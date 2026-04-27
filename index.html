@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimberio Restaurant - E-Brosur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap');
+        
+        :root {
+            --brand-gold: #d4a373;
+            --brand-dark: #1a1a1a;
+            --brand-cream: #fefae0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-cream);
+            color: var(--brand-dark);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 163, 115, 0.2);
+        }
+
+        .cta-button {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+        }
+
+        input, select, textarea {
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #d4a373;
+            box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="hero-gradient h-screen flex flex-col justify-center items-center text-center px-4 text-white">
+        <div class="mb-6 tracking-widest uppercase text-sm font-semibold text-gray-300">Selamat Datang di</div>
+        <h1 class="text-5xl md:text-7xl mb-4">Rimberio Restaurant</h1>
+        <p class="text-lg md:text-xl max-w-2xl font-light italic text-gray-200">
+            "Experience the fine dining and beautiful ambience behind our restaurant."
+        </p>
+        <div class="mt-10 animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-amber-600 font-semibold tracking-widest uppercase text-sm">Tentang Kami</span>
+                <h2 class="text-4xl mt-2 mb-6">Ambience & Design</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Rimberio Restaurant bukan sekadar tempat makan. Kami mengusung konsep desain interior yang menggabungkan estetika modern dengan kenyamanan klasik. Setiap sudut dirancang untuk memberikan suasana yang hangat, menjadikannya tempat sempurna untuk berbagi cerita dan rasa.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="border-l-4 border-amber-500 pl-4">
+                        <h4 class="font-bold">Visi</h4>
+                        <p class="text-sm text-gray-500">Menjadi destinasi kuliner utama dengan pelayanan standar dunia.</p>
+                    </div>
+                    <div class="border-l-4 border-amber-500 pl-4">
+                        <h4 class="font-bold">Misi</h4>
+                        <p class="text-sm text-gray-500">Menyajikan hidangan berkualitas dengan bahan lokal pilihan.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Interior Restoran" class="rounded-2xl shadow-2xl">
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg hidden md:block">
+                    <p class="text-amber-600 font-bold text-2xl">10+</p>
+                    <p class="text-xs uppercase tracking-tighter">Tahun Pengalaman</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Showcase -->
+    <section class="bg-stone-900 py-20 px-6 text-white">
+        <div class="max-w-6xl mx-auto text-center mb-16">
+            <h2 class="text-4xl mb-4">Our Signature Dishes</h2>
+            <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <!-- Item 1 -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Menu 1" class="group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Best Seller 01</h3>
+                <p class="text-gray-400 text-sm">Paduan sempurna rempah pilihan dengan teknik memasak slow-cooked.</p>
+            </div>
+            <!-- Item 2 -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7bb7445?auto=format&fit=crop&w=500&q=80" alt="Menu 2" class="group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Signature Platter</h3>
+                <p class="text-gray-400 text-sm">Kombinasi rasa yang mengeksplorasi kekayaan kuliner nusantara.</p>
+            </div>
+            <!-- Item 3 -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Menu 3" class="group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Chef's Special</h3>
+                <p class="text-gray-400 text-sm">Menu musiman yang dikurasi langsung oleh Head Chef kami.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <span class="text-amber-600 font-semibold uppercase tracking-widest text-sm">Layanan Spesial</span>
+            <h2 class="text-4xl mt-2">Our Service Packages</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Wedding -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:bg-amber-50 transition">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-heart text-amber-600 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl mb-4">Wedding Package</h3>
+                <p class="text-gray-500 text-sm mb-6">Rayakan momen seumur hidup dalam suasana yang intim dan elegan.</p>
+                <ul class="text-left text-xs text-gray-600 space-y-2 mb-6">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Custom Catering Menu</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Exclusive Venue Usage</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Standard Decoration</li>
+                </ul>
+            </div>
+            <!-- Meeting -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:bg-amber-50 transition border-amber-200 border-2 shadow-xl scale-105">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-briefcase text-amber-600 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl mb-4">Meeting Package</h3>
+                <p class="text-gray-500 text-sm mb-6">Ruang diskusi yang kondusif lengkap dengan fasilitas multimedia.</p>
+                <ul class="text-left text-xs text-gray-600 space-y-2 mb-6">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> High-Speed Wi-Fi</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Projector & Sound System</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Coffee Break & Lunch</li>
+                </ul>
+            </div>
+            <!-- Birthday -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:bg-amber-50 transition">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-birthday-cake text-amber-600 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl mb-4">Birthday Package</h3>
+                <p class="text-gray-500 text-sm mb-6">Jadikan hari bertambahnya usia lebih bermakna bersama kerabat.</p>
+                <ul class="text-left text-xs text-gray-600 space-y-2 mb-6">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Birthday Cake Special</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Table Setting Decoration</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Photography Spot</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="py-20 px-6 bg-stone-50">
+        <div class="max-w-4xl mx-auto glass-card p-8 md:p-12 rounded-3xl shadow-xl">
+            <div class="text-center mb-10">
+                <h2 class="text-4xl mb-2">Formulir Reservasi</h2>
+                <p class="text-gray-500">Isi detail rencana kunjungan atau acara Anda di bawah ini.</p>
+            </div>
+            
+            <form id="reservationForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 ml-1">Nama Lengkap</label>
+                        <input type="text" id="name" required class="w-full px-4 py-3 rounded-xl" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 ml-1">Nomor WhatsApp</label>
+                        <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-xl" placeholder="0812xxxx">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 ml-1">Tanggal</label>
+                        <input type="date" id="date" required class="w-full px-4 py-3 rounded-xl">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 ml-1">Jumlah Tamu</label>
+                        <input type="number" id="guests" min="1" required class="w-full px-4 py-3 rounded-xl" placeholder="Orang">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 ml-1">Tipe Paket</label>
+                        <select id="package" class="w-full px-4 py-3 rounded-xl appearance-none bg-white">
+                            <option value="Dine-in Biasa">Dine-in Biasa</option>
+                            <option value="Wedding Package">Wedding Package</option>
+                            <option value="Meeting Package">Meeting Package</option>
+                            <option value="Birthday Package">Birthday Package</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold mb-2 ml-1">Catatan Tambahan (Opsional)</label>
+                    <textarea id="notes" rows="3" class="w-full px-4 py-3 rounded-xl" placeholder="Alergi makanan, dekorasi khusus, dll."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-4 rounded-xl transition duration-300 shadow-lg flex items-center justify-center gap-2">
+                    <i class="fas fa-paper-plane"></i>
+                    Kirim Reservasi via WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-white py-20 px-6 text-center shadow-inner">
+        <h2 class="text-3xl md:text-5xl mb-6">Butuh Bantuan Langsung?</h2>
+        <p class="text-gray-500 max-w-xl mx-auto mb-10">
+            Tim kami siap membantu Anda merencanakan acara spesial dengan konsultasi gratis.
+        </p>
+        <a href="https://wa.me/628123456789?text=Halo%20Rimberio%20Restaurant,%20saya%20ingin%20tanya%20detail%20mengenai%20layanan%20restoran" 
+           class="cta-button bg-[#25D366] text-white px-8 py-4 rounded-full font-bold text-lg inline-flex items-center gap-3">
+            <i class="fab fa-whatsapp text-2xl"></i>
+            Tanya Admin via WhatsApp
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-100 py-12 px-6 text-center">
+        <div class="mb-6 flex justify-center gap-6 text-stone-400">
+            <a href="#"><i class="fab fa-instagram hover:text-amber-600 transition"></i></a>
+            <a href="#"><i class="fab fa-facebook hover:text-amber-600 transition"></i></a>
+            <a href="#"><i class="fab fa-twitter hover:text-amber-600 transition"></i></a>
+        </div>
+        <p class="text-stone-500 text-xs">
+            &copy; 2026 Rimberio Restaurant. All Rights Reserved. <br>
+            Jl. Kuliner No. 123, Kota Rasa, Indonesia.
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById('reservationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const date = document.getElementById('date').value;
+            const guests = document.getElementById('guests').value;
+            const pkg = document.getElementById('package').value;
+            const notes = document.getElementById('notes').value;
+            
+            const message = `Halo Rimberio Restaurant, saya ingin melakukan reservasi:%0A%0A` +
+                            `Nama: ${name}%0A` +
+                            `WhatsApp: ${phone}%0A` +
+                            `Tanggal: ${date}%0A` +
+                            `Jumlah Tamu: ${guests} orang%0A` +
+                            `Paket: ${pkg}%0A` +
+                            `Catatan: ${notes || '-'}`;
+            
+            // Mengarahkan ke WhatsApp dengan pesan terformat
+            window.location.href = `https://wa.me/628123456789?text=${message}`;
+        });
+    </script>
+
+</body>
+</html>
